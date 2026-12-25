@@ -93,6 +93,20 @@
   .contact-box a{color:var(--amber);text-decoration:none;font-weight:700}
   .cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:26px}
   .cgrid b{display:block;color:var(--amber);letter-spacing:1.6px;font-size:12px;text-transform:uppercase;margin-bottom:6px}
+  .cform{margin-top:34px;border-top:1px solid rgba(255,255,255,.18);padding-top:30px;display:grid;gap:16px}
+  .cform label{display:grid;gap:7px;font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--amber)}
+  .cform input,.cform select,.cform textarea{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.28);color:#fff;padding:12px 14px;font-size:15px;font-family:inherit;border-radius:4px;width:100%}
+  .cform input:focus,.cform select:focus,.cform textarea:focus{outline:2px solid var(--amber);border-color:transparent}
+  .cform select option{color:#0a1f33}
+  .frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:640px){.frow{grid-template-columns:1fr}}
+  .csubmit{background:var(--amber);color:var(--navy);border:none;font-weight:800;letter-spacing:1px;text-transform:uppercase;font-size:14px;padding:14px 26px;border-radius:4px;cursor:pointer;justify-self:start}
+  .csubmit:hover{filter:brightness(1.08)}
+  .fnote{font-size:13px;color:#cfdce8}
+  .thanks{display:none;margin-top:22px;border:1px solid var(--amber);padding:16px 18px;border-radius:4px}
+  .thanks:target{display:block}
+  .thanks b{color:#fff;display:block;margin-bottom:4px}
+  .thanks span{color:#cfdce8;font-size:14px}
   .cgrid span{font-size:16.5px;color:#fff}
   /* footer */
   footer{background:#061627;color:#b9c8d6;padding:44px 0 30px;font-size:14px}
@@ -290,8 +304,37 @@
       <div class="cgrid">
         <div><b>Head Office</b><span>106 West Walnut Park Drive<br>Philadelphia, PA 19120</span></div>
         <div><b>Phone</b><span><a href="tel:+12673260268">(267) 326-0268</a></span></div>
-        <div><b>Email</b><span><a href="mailto:solomonkinllc@gmail.com">solomonkinllc@gmail.com</a></span></div>
+        <div><b>Email</b><span><a href="mailto:infobus@solomonkinllc.com">infobus@solomonkinllc.com</a></span></div>
       </div>
+      <form class="cform" action="https://formsubmit.co/infobus@solomonkinllc.com" method="POST">
+        <input type="hidden" name="_subject" value="Website Inquiry — Solomon Kin Construction LLC">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden" name="_next" value="https://solomonkinconstruction.com/#contact-thanks">
+        <input type="text" name="_honey" style="display:none">
+        <div class="frow">
+          <label>Your name<input type="text" name="name" required autocomplete="name"></label>
+          <label>Company<input type="text" name="company" autocomplete="organization"></label>
+        </div>
+        <div class="frow">
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+        </div>
+        <label>Inquiry type
+          <select name="inquiry_type">
+            <option>Project / General Contracting</option>
+            <option>Building Materials Supply</option>
+            <option>Manpower / Staffing</option>
+            <option>Supplier &amp; Subcontractor Registration</option>
+            <option>Teaming / Joint Venture</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Tell us about the project or need<textarea name="message" rows="5" required></textarea></label>
+        <button type="submit" class="csubmit">Send Inquiry</button>
+        <p class="fnote">Submissions go directly to our team at infobus@solomonkinllc.com. We respond to every serious inquiry.</p>
+      </form>
+      <div id="contact-thanks" class="thanks"><b>Thank you — your inquiry is in.</b><span>Our team will reply from infobus@solomonkinllc.com.</span></div>
     </div>
   </div>
 </section>
