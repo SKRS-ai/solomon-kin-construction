@@ -10,7 +10,17 @@ estate development & acquisition, under one roof. A Solomon Kin company.
 
 ## Structure
 
-- `index.html` — the complete single-page site (no build step)
+- `index.html` — homepage / hub linking every department
+- `styles.css` — shared stylesheet for all pages
+- Department pages: `general-contracting.html`, `building-materials.html`,
+  `manpower-staffing.html`, `architecture-design.html`,
+  `real-estate-development.html`, `service-trades.html`,
+  `renovation-restoration.html`, `roofing.html`, `concrete-masonry.html`,
+  `demolition-site-work.html`, `property-preservation.html`
+- `projects.html` — projects & capabilities (general capability terms only)
+- `members.html` — trade-partner portal registration + member sign-in
+  (FormSubmit to infobus@solomonkinllc.com)
+- `assets/` — site photography
 - `CNAME` — custom domain for GitHub Pages
 
 ## Contact

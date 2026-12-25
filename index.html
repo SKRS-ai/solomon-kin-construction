@@ -5,123 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Solomon Kin Construction LLC — We Build. We Supply. We Deliver.</title>
 <meta name="description" content="Solomon Kin Construction LLC is a vertically integrated construction company based in Philadelphia, PA — building materials supply, manpower, self-performed trades, general contracting, and real estate development under one roof.">
-<style>
-  :root{
-    --navy:#0a1f33; --navy2:#0e2c47; --steel:#33506e; --amber:#f2a900; --amber2:#c98a00;
-    --ink:#12222f; --slate:#4a5a68; --line:#d9e0e6; --paper:#ffffff; --wash:#f2f5f7; --wash2:#e8edf1;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
-  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;color:var(--navy);letter-spacing:.2px}
-  a{color:var(--navy)}
-  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-  /* utility bar */
-  .util{background:var(--navy);color:#fff;font-size:13px}
-  .util .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:7px;padding-bottom:7px;gap:16px;flex-wrap:wrap}
-  .util a{color:#fff;text-decoration:none}
-  .util .u-right{display:flex;gap:22px;flex-wrap:wrap}
-  .util .amber{color:var(--amber);font-weight:700}
-  /* header */
-  header{position:sticky;top:0;background:#fff;border-bottom:3px solid var(--amber);z-index:50;box-shadow:0 1px 6px rgba(10,31,51,.08)}
-  .hrow{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1200px;margin:0 auto;gap:20px}
-  .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
-  .mark{width:52px;height:52px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:24px;font-weight:700;border-bottom:5px solid var(--amber);flex:none}
-  .brand .bname{font-family:Georgia,serif;font-size:21px;font-weight:700;color:var(--navy);line-height:1.1}
-  .brand .bsub{font-size:11px;letter-spacing:2.2px;color:var(--steel);text-transform:uppercase}
-  nav{display:flex;gap:26px;flex-wrap:wrap}
-  nav a{text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.4px;color:var(--navy);text-transform:uppercase}
-  nav a:hover{color:var(--amber2)}
-  .cta-btn{background:var(--amber);color:var(--navy)!important;padding:10px 18px;border-radius:2px}
-  .cta-btn:hover{background:var(--amber2);color:#fff!important}
-  /* hero */
-  .hero{background:linear-gradient(115deg,var(--navy) 55%,var(--navy2));color:#fff;position:relative;overflow:hidden}
-  .hero:before{content:"";position:absolute;inset:0;background:
-    repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 90px),
-    repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 90px)}
-  .hero .wrap{position:relative;padding-top:86px;padding-bottom:86px}
-  .kicker{color:var(--amber);font-weight:700;letter-spacing:3px;font-size:13px;text-transform:uppercase;margin-bottom:18px}
-  .hero h1{color:#fff;font-size:54px;line-height:1.08;max-width:820px}
-  .hero h1 .a{color:var(--amber)}
-  .hero p{margin-top:22px;font-size:19px;max-width:700px;color:#dbe5ee}
-  .hero .btns{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
-  .btn{display:inline-block;padding:14px 26px;font-weight:700;font-size:15px;text-decoration:none;border-radius:2px;letter-spacing:.4px}
-  .btn-amber{background:var(--amber);color:var(--navy)}
-  .btn-amber:hover{background:var(--amber2);color:#fff}
-  .btn-ghost{border:2px solid #fff;color:#fff}
-  .btn-ghost:hover{background:#fff;color:var(--navy)}
-  /* value strip */
-  .strip{background:var(--amber)}
-  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
-  .strip div{padding:20px 18px;text-align:center;font-weight:700;color:var(--navy);font-size:15px;letter-spacing:.6px;text-transform:uppercase;border-left:1px solid rgba(10,31,51,.18)}
-  .strip div:first-child{border-left:none}
-  /* sections */
-  section{padding:76px 0}
-  .alt{background:var(--wash)}
-  .sec-head{max-width:760px;margin-bottom:44px}
-  .sec-head .kicker{margin-bottom:10px}
-  .sec-head h2{font-size:36px;line-height:1.15}
-  .sec-head p{margin-top:14px;color:var(--slate);font-size:17px}
-  .grid{display:grid;gap:22px}
-  .g3{grid-template-columns:repeat(3,1fr)}
-  .g2{grid-template-columns:repeat(2,1fr)}
-  .g4{grid-template-columns:repeat(4,1fr)}
-  .card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);padding:28px 24px}
-  .card:hover{border-top-color:var(--amber)}
-  .card h3{font-size:20px;margin-bottom:10px}
-  .card p{color:var(--slate);font-size:15px}
-  .card ul{margin:10px 0 0 18px;color:var(--slate);font-size:15px}
-  .card ul li{margin-bottom:5px}
-  .num{font-family:Georgia,serif;font-size:30px;color:var(--amber2);font-weight:700;display:block;margin-bottom:8px}
-  /* model flow */
-  .flow{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-  .step{background:var(--navy);color:#fff;padding:24px 18px;position:relative}
-  .step b{display:block;font-family:Georgia,serif;font-size:19px;margin-bottom:8px;color:#fff}
-  .step span{font-size:14px;color:#cfdce8}
-  .step .n{position:absolute;top:10px;right:14px;color:var(--amber);font-family:Georgia,serif;font-size:22px;font-weight:700}
-  /* two-col */
-  .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
-  .split p{color:var(--slate);font-size:16.5px;margin-bottom:16px}
-  .split p b{color:var(--ink)}
-  .checklist{list-style:none}
-  .checklist li{padding:11px 0 11px 30px;position:relative;border-bottom:1px solid var(--line);font-size:16px}
-  .checklist li:before{content:"";position:absolute;left:2px;top:17px;width:12px;height:12px;background:var(--amber)}
-  /* contact */
-  .contact-box{background:var(--navy);color:#fff;padding:44px}
-  .contact-box h2{color:#fff}
-  .contact-box p{color:#cfdce8}
-  .contact-box a{color:var(--amber);text-decoration:none;font-weight:700}
-  .cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:26px}
-  .cgrid b{display:block;color:var(--amber);letter-spacing:1.6px;font-size:12px;text-transform:uppercase;margin-bottom:6px}
-  .cform{margin-top:34px;border-top:1px solid rgba(255,255,255,.18);padding-top:30px;display:grid;gap:16px}
-  .cform label{display:grid;gap:7px;font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--amber)}
-  .cform input,.cform select,.cform textarea{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.28);color:#fff;padding:12px 14px;font-size:15px;font-family:inherit;border-radius:4px;width:100%}
-  .cform input:focus,.cform select:focus,.cform textarea:focus{outline:2px solid var(--amber);border-color:transparent}
-  .cform select option{color:#0a1f33}
-  .frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  @media(max-width:640px){.frow{grid-template-columns:1fr}}
-  .csubmit{background:var(--amber);color:var(--navy);border:none;font-weight:800;letter-spacing:1px;text-transform:uppercase;font-size:14px;padding:14px 26px;border-radius:4px;cursor:pointer;justify-self:start}
-  .csubmit:hover{filter:brightness(1.08)}
-  .fnote{font-size:13px;color:#cfdce8}
-  .thanks{display:none;margin-top:22px;border:1px solid var(--amber);padding:16px 18px;border-radius:4px}
-  .thanks:target{display:block}
-  .thanks b{color:#fff;display:block;margin-bottom:4px}
-  .thanks span{color:#cfdce8;font-size:14px}
-  .cgrid span{font-size:16.5px;color:#fff}
-  /* footer */
-  footer{background:#061627;color:#b9c8d6;padding:44px 0 30px;font-size:14px}
-  footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
-  footer b{color:#fff}
-  footer a{color:#b9c8d6;text-decoration:none}
-  .fine{border-top:1px solid rgba(255,255,255,.14);margin-top:26px;padding-top:18px;font-size:12.5px;color:#8fa3b5}
-  @media(max-width:960px){
-    .g3,.g4,.flow{grid-template-columns:repeat(2,1fr)}
-    .strip .wrap{grid-template-columns:repeat(2,1fr)}
-    .split,.g2,.cgrid{grid-template-columns:1fr}
-    .hero h1{font-size:38px}
-    nav{display:none}
-  }
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
@@ -130,7 +14,7 @@
     <div>Philadelphia, Pennsylvania &nbsp;·&nbsp; A Solomon Kin Company</div>
     <div class="u-right">
       <span>Call us: <a class="amber" href="tel:+12673260268">(267) 326-0268</a></span>
-      <a href="#contact">Supplier &amp; Subcontractor Registration</a>
+      <a href="members.html">Supplier &amp; Subcontractor Registration</a>
       <a href="#government">Government Contracting</a>
     </div>
   </div>
@@ -138,7 +22,7 @@
 
 <header>
   <div class="hrow">
-    <a class="brand" href="#top">
+    <a class="brand" href="index.html">
       <div class="mark">SK</div>
       <div>
         <div class="bname">Solomon Kin Construction</div>
@@ -147,11 +31,11 @@
     </a>
     <nav>
       <a href="#about">About</a>
-      <a href="#capabilities">Capabilities</a>
+      <a href="#departments">Departments</a>
+      <a href="projects.html">Projects</a>
       <a href="#sectors">Sectors</a>
-      <a href="#model">Our Model</a>
-      <a href="#safety">Safety</a>
       <a href="#government">Government</a>
+      <a href="members.html">Members</a>
       <a href="#contact" class="cta-btn">Contact</a>
     </nav>
   </div>
@@ -163,7 +47,7 @@
     <h1>We build. We supply. <span class="a">We deliver.</span></h1>
     <p>Solomon Kin Construction LLC unites building-materials supply, skilled manpower, self-performed trades, and development under one roof — the integrated model the largest builders in America use to control cost, schedule, and quality on every project.</p>
     <div class="btns">
-      <a class="btn btn-amber" href="#capabilities">Explore Our Capabilities</a>
+      <a class="btn btn-amber" href="#departments">Explore Our Departments</a>
       <a class="btn btn-ghost" href="#contact">Start a Conversation</a>
     </div>
   </div>
@@ -177,6 +61,8 @@
     <div>Development</div>
   </div>
 </div>
+
+<div class="heroimg"><img src="assets/hero-site.webp" alt="Commercial construction in progress — Solomon Kin Construction LLC"></div>
 
 <section id="about">
   <div class="wrap">
@@ -202,26 +88,26 @@
   </div>
 </section>
 
-<section id="capabilities" class="alt">
+<section id="departments" class="alt">
   <div class="wrap">
     <div class="sec-head">
-      <div class="kicker">Capabilities</div>
-      <h2>Full-spectrum construction capability</h2>
-      <p>Eleven lines of business, one integrated delivery system — modeled on how America's largest construction and building-products companies organize to win and perform major work.</p>
+      <div class="kicker">Departments</div>
+      <h2>Eleven departments, one integrated company</h2>
+      <p>Construction, architecture, and building materials are serious disciplines, and we are organized like it: a department for every scope, each with its own process, its own standards, and its own page. Explore the company department by department.</p>
     </div>
     <div class="grid g3">
-      <div class="card"><span class="num">01</span><h3>General Contracting &amp; Construction Management</h3><p>Ground-up construction, design-build delivery, and construction management for public and private owners — budgeting, scheduling, procurement, and field supervision under one accountable team.</p></div>
-      <div class="card"><span class="num">02</span><h3>Building Materials Supply</h3><p>Wholesale sourcing and scheduled delivery of lumber, concrete products, steel, roofing, drywall, and finish materials — the supply backbone that keeps our own projects and our contractor customers moving.</p></div>
-      <div class="card"><span class="num">03</span><h3>Manpower Procurement</h3><p>Skilled-labor staffing across the construction trades — vetted crews scaled to the project, from single-trade support to full site staffing for owners, primes, and developers.</p></div>
-      <div class="card"><span class="num">04</span><h3>Renovation &amp; Rehabilitation</h3><p>Interior and exterior renovation, adaptive reuse, capital improvements, and occupied-space rehabilitation for institutional, commercial, and multifamily properties.</p></div>
-      <div class="card"><span class="num">05</span><h3>Trades Services</h3><p>Self-performed and managed trade work:</p><ul><li>Plumbing</li><li>HVAC</li><li>Electrical</li><li>Painting &amp; coatings</li><li>Carpentry, drywall &amp; framing</li><li>Flooring</li></ul></div>
-      <div class="card"><span class="num">06</span><h3>Concrete, Masonry &amp; Paving</h3><p>Flatwork, foundations, masonry, asphalt paving, and hardscaping — the heavy scopes that set the pace of every site.</p></div>
-      <div class="card"><span class="num">07</span><h3>Roofing</h3><p>Commercial and residential roofing systems — replacement, repair, and preventive maintenance programs.</p></div>
-      <div class="card"><span class="num">08</span><h3>Site Work &amp; Demolition</h3><p>Excavation, grading, site preparation, selective demolition, and debris management — clean, safe sites ready to build.</p></div>
-      <div class="card"><span class="num">09</span><h3>Design &amp; Architecture</h3><p>Architectural design and engineering delivered with our licensed design partners — from concept and permitting support to construction documents.</p></div>
-      <div class="card"><span class="num">10</span><h3>Real Estate Development &amp; Acquisition</h3><p>Ground-up development and value-add acquisition of residential and commercial property, Philadelphia first — we build what we own, and we own what we build.</p></div>
-      <div class="card"><span class="num">11</span><h3>Facilities Maintenance &amp; Preservation</h3><p>Preventive maintenance, repair programs, janitorial and grounds services, snow removal, and property preservation for portfolios and public facilities.</p></div>
-      <div class="card"><span class="num">+</span><h3>Restoration &amp; Recovery</h3><p>Waterproofing, insulation, glass and glazing, welding and metal fabrication, and disaster-recovery restoration — the specialty scopes that complete the building envelope.</p></div>
+      <a class="dcard" href="general-contracting.html"><img src="assets/hero-site.webp" alt="General Contracting & Construction Management"><div class="dbody"><h3>General Contracting & Construction Management</h3><p>Ground-up construction, design-build, and construction management — one accountable team from estimate to closeout.</p><span class="go">Explore the department →</span></div></a>
+      <a class="dcard" href="building-materials.html"><img src="assets/materials-warehouse.webp" alt="Building Materials"><div class="dbody"><h3>Building Materials</h3><p>Wholesale sourcing, specification verification, and scheduled jobsite delivery of the materials every project runs on.</p><span class="go">Explore the department →</span></div></a>
+      <a class="dcard" href="manpower-staffing.html"><img src="assets/engineers-review.webp" alt="Manpower & Staffing"><div class="dbody"><h3>Manpower & Staffing</h3><p>Vetted tradespeople and crews, verified and documented, scaled to the project and supervised in the field.</p><span class="go">Explore the department →</span></div></a>
+      <a class="dcard" href="architecture-design.html"><img src="assets/blueprints.webp" alt="Architecture & Design"><div class="dbody"><h3>Architecture & Design</h3><p>Schematics through permitted construction documents, with licensed design partners and buildability review at every stage.</p><span class="go">Explore the department →</span></div></a>
+      <a class="dcard" href="real-estate-development.html"><img src="assets/development.webp" alt="Real Estate Development & Acquisition"><div class="dbody"><h3>Real Estate Development & Acquisition</h3><p>Ground-up development and value-add acquisition, underwritten on real construction costs and built by our own organization.</p><span class="go">Explore the department →</span></div></a>
+      <a class="dcard" href="service-trades.html"><img src="assets/service-trades.webp" alt="Service Trades"><div class="dbody"><h3>Service Trades</h3><p>Plumbing, HVAC, electrical, painting, maintenance and repair, and grounds — one accountable service for working buildings.</p><span class="go">Explore the department →</span></div></a>
+      <a class="dcard" href="renovation-restoration.html"><img src="assets/renovation.webp" alt="Renovation & Restoration"><div class="dbody"><h3>Renovation & Restoration</h3><p>Interior and exterior renovation, adaptive reuse, and occupied-space rehabilitation, scoped against the building as it stands.</p><span class="go">Explore the department →</span></div></a>
+      <a class="dcard" href="roofing.html"><img src="assets/roofing.webp" alt="Roofing"><div class="dbody"><h3>Roofing</h3><p>Replacement, repair, and maintenance programs for commercial and residential roofs — assessed honestly, installed to specification.</p><span class="go">Explore the department →</span></div></a>
+      <a class="dcard" href="concrete-masonry.html"><img src="assets/masonry.webp" alt="Concrete & Masonry"><div class="dbody"><h3>Concrete & Masonry</h3><p>Foundations, flatwork, brick, block, and stone — placed, finished, and documented to last the life of the building.</p><span class="go">Explore the department →</span></div></a>
+      <a class="dcard" href="demolition-site-work.html"><img src="assets/demolition.webp" alt="Demolition & Site Work"><div class="dbody"><h3>Demolition & Site Work</h3><p>Controlled demolition, excavation, and grading — clean, safe, documented sites ready to build.</p><span class="go">Explore the department →</span></div></a>
+      <a class="dcard" href="property-preservation.html"><img src="assets/earthwork.webp" alt="Property Preservation & Janitorial"><div class="dbody"><h3>Property Preservation & Janitorial</h3><p>Preservation, janitorial, and grounds programs for portfolios and public facilities, verified with photographic reporting.</p><span class="go">Explore the department →</span></div></a>
+      <a class="dcard" href="projects.html"><img src="assets/engineers-review.webp" alt="Projects & Capabilities"><div class="dbody"><h3>Projects & Capabilities</h3><p>Government and commercial procurement support, on-call repair services, and our company standing — stated plainly.</p><span class="go">Explore the department →</span></div></a>
     </div>
   </div>
 </section>
@@ -265,7 +151,7 @@
         <div class="kicker">Safety &amp; Compliance</div>
         <h2 style="font-size:36px;line-height:1.15;margin-bottom:18px">Safety is the first deliverable</h2>
         <p>Every Solomon Kin Construction project starts with a site-specific safety plan, OSHA-aligned work practices, and daily accountability from the field leadership. Our goal on every site, every day, is zero incidents — and a crew that goes home in the condition it arrived.</p>
-        <p>We carry full commercial general liability coverage through the Solomon Kin organization and comply with the insurance, licensing, and reporting requirements of every jurisdiction and owner we serve.</p>
+        <p>Insurance, licensing, and compliance documentation is maintained for the company and furnished to owners matched to each engagement's requirements, in every jurisdiction we serve.</p>
       </div>
       <div>
         <ul class="checklist">
@@ -353,8 +239,8 @@
     </div>
     <div>
       <b>Navigate</b><br>
-      <a href="#about">About</a> · <a href="#capabilities">Capabilities</a> · <a href="#sectors">Sectors</a><br>
-      <a href="#model">Our Model</a> · <a href="#safety">Safety</a> · <a href="#government">Government</a>
+      <a href="#departments">Departments</a> · <a href="projects.html">Projects</a> · <a href="members.html">Members</a><br>
+      <a href="#about">About</a> · <a href="#safety">Safety</a> · <a href="#government">Government</a>
     </div>
   </div>
   <div class="wrap fine">© 2026 Solomon Kin Construction LLC. All rights reserved. &nbsp;·&nbsp; solomonkinconstruction.com</div>
