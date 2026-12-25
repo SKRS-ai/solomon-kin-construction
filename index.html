@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solomon Kin Construction LLC — We Build. We Supply. We Deliver.</title>
+<meta name="description" content="Solomon Kin Construction LLC is a vertically integrated construction company based in Philadelphia, PA — building materials supply, manpower, self-performed trades, general contracting, and real estate development under one roof.">
+<style>
+  :root{
+    --navy:#0a1f33; --navy2:#0e2c47; --steel:#33506e; --amber:#f2a900; --amber2:#c98a00;
+    --ink:#12222f; --slate:#4a5a68; --line:#d9e0e6; --paper:#ffffff; --wash:#f2f5f7; --wash2:#e8edf1;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;color:var(--navy);letter-spacing:.2px}
+  a{color:var(--navy)}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  /* utility bar */
+  .util{background:var(--navy);color:#fff;font-size:13px}
+  .util .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:7px;padding-bottom:7px;gap:16px;flex-wrap:wrap}
+  .util a{color:#fff;text-decoration:none}
+  .util .u-right{display:flex;gap:22px;flex-wrap:wrap}
+  .util .amber{color:var(--amber);font-weight:700}
+  /* header */
+  header{position:sticky;top:0;background:#fff;border-bottom:3px solid var(--amber);z-index:50;box-shadow:0 1px 6px rgba(10,31,51,.08)}
+  .hrow{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1200px;margin:0 auto;gap:20px}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+  .mark{width:52px;height:52px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:24px;font-weight:700;border-bottom:5px solid var(--amber);flex:none}
+  .brand .bname{font-family:Georgia,serif;font-size:21px;font-weight:700;color:var(--navy);line-height:1.1}
+  .brand .bsub{font-size:11px;letter-spacing:2.2px;color:var(--steel);text-transform:uppercase}
+  nav{display:flex;gap:26px;flex-wrap:wrap}
+  nav a{text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.4px;color:var(--navy);text-transform:uppercase}
+  nav a:hover{color:var(--amber2)}
+  .cta-btn{background:var(--amber);color:var(--navy)!important;padding:10px 18px;border-radius:2px}
+  .cta-btn:hover{background:var(--amber2);color:#fff!important}
+  /* hero */
+  .hero{background:linear-gradient(115deg,var(--navy) 55%,var(--navy2));color:#fff;position:relative;overflow:hidden}
+  .hero:before{content:"";position:absolute;inset:0;background:
+    repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 90px),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 90px)}
+  .hero .wrap{position:relative;padding-top:86px;padding-bottom:86px}
+  .kicker{color:var(--amber);font-weight:700;letter-spacing:3px;font-size:13px;text-transform:uppercase;margin-bottom:18px}
+  .hero h1{color:#fff;font-size:54px;line-height:1.08;max-width:820px}
+  .hero h1 .a{color:var(--amber)}
+  .hero p{margin-top:22px;font-size:19px;max-width:700px;color:#dbe5ee}
+  .hero .btns{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 26px;font-weight:700;font-size:15px;text-decoration:none;border-radius:2px;letter-spacing:.4px}
+  .btn-amber{background:var(--amber);color:var(--navy)}
+  .btn-amber:hover{background:var(--amber2);color:#fff}
+  .btn-ghost{border:2px solid #fff;color:#fff}
+  .btn-ghost:hover{background:#fff;color:var(--navy)}
+  /* value strip */
+  .strip{background:var(--amber)}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .strip div{padding:20px 18px;text-align:center;font-weight:700;color:var(--navy);font-size:15px;letter-spacing:.6px;text-transform:uppercase;border-left:1px solid rgba(10,31,51,.18)}
+  .strip div:first-child{border-left:none}
+  /* sections */
+  section{padding:76px 0}
+  .alt{background:var(--wash)}
+  .sec-head{max-width:760px;margin-bottom:44px}
+  .sec-head .kicker{margin-bottom:10px}
+  .sec-head h2{font-size:36px;line-height:1.15}
+  .sec-head p{margin-top:14px;color:var(--slate);font-size:17px}
+  .grid{display:grid;gap:22px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);padding:28px 24px}
+  .card:hover{border-top-color:var(--amber)}
+  .card h3{font-size:20px;margin-bottom:10px}
+  .card p{color:var(--slate);font-size:15px}
+  .card ul{margin:10px 0 0 18px;color:var(--slate);font-size:15px}
+  .card ul li{margin-bottom:5px}
+  .num{font-family:Georgia,serif;font-size:30px;color:var(--amber2);font-weight:700;display:block;margin-bottom:8px}
+  /* model flow */
+  .flow{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  .step{background:var(--navy);color:#fff;padding:24px 18px;position:relative}
+  .step b{display:block;font-family:Georgia,serif;font-size:19px;margin-bottom:8px;color:#fff}
+  .step span{font-size:14px;color:#cfdce8}
+  .step .n{position:absolute;top:10px;right:14px;color:var(--amber);font-family:Georgia,serif;font-size:22px;font-weight:700}
+  /* two-col */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .split p{color:var(--slate);font-size:16.5px;margin-bottom:16px}
+  .split p b{color:var(--ink)}
+  .checklist{list-style:none}
+  .checklist li{padding:11px 0 11px 30px;position:relative;border-bottom:1px solid var(--line);font-size:16px}
+  .checklist li:before{content:"";position:absolute;left:2px;top:17px;width:12px;height:12px;background:var(--amber)}
+  /* contact */
+  .contact-box{background:var(--navy);color:#fff;padding:44px}
+  .contact-box h2{color:#fff}
+  .contact-box p{color:#cfdce8}
+  .contact-box a{color:var(--amber);text-decoration:none;font-weight:700}
+  .cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:26px}
+  .cgrid b{display:block;color:var(--amber);letter-spacing:1.6px;font-size:12px;text-transform:uppercase;margin-bottom:6px}
+  .cgrid span{font-size:16.5px;color:#fff}
+  /* footer */
+  footer{background:#061627;color:#b9c8d6;padding:44px 0 30px;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  footer b{color:#fff}
+  footer a{color:#b9c8d6;text-decoration:none}
+  .fine{border-top:1px solid rgba(255,255,255,.14);margin-top:26px;padding-top:18px;font-size:12.5px;color:#8fa3b5}
+  @media(max-width:960px){
+    .g3,.g4,.flow{grid-template-columns:repeat(2,1fr)}
+    .strip .wrap{grid-template-columns:repeat(2,1fr)}
+    .split,.g2,.cgrid{grid-template-columns:1fr}
+    .hero h1{font-size:38px}
+    nav{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="util">
+  <div class="wrap">
+    <div>Philadelphia, Pennsylvania &nbsp;·&nbsp; A Solomon Kin Company</div>
+    <div class="u-right">
+      <span>Call us: <a class="amber" href="tel:+12673260268">(267) 326-0268</a></span>
+      <a href="#contact">Supplier &amp; Subcontractor Registration</a>
+      <a href="#government">Government Contracting</a>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="hrow">
+    <a class="brand" href="#top">
+      <div class="mark">SK</div>
+      <div>
+        <div class="bname">Solomon Kin Construction</div>
+        <div class="bsub">Build · Supply · Deliver</div>
+      </div>
+    </a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#sectors">Sectors</a>
+      <a href="#model">Our Model</a>
+      <a href="#safety">Safety</a>
+      <a href="#government">Government</a>
+      <a href="#contact" class="cta-btn">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="kicker">Vertically Integrated Construction</div>
+    <h1>We build. We supply. <span class="a">We deliver.</span></h1>
+    <p>Solomon Kin Construction LLC unites building-materials supply, skilled manpower, self-performed trades, and development under one roof — the integrated model the largest builders in America use to control cost, schedule, and quality on every project.</p>
+    <div class="btns">
+      <a class="btn btn-amber" href="#capabilities">Explore Our Capabilities</a>
+      <a class="btn btn-ghost" href="#contact">Start a Conversation</a>
+    </div>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap">
+    <div>Building Materials</div>
+    <div>Skilled Manpower</div>
+    <div>Self-Performed Trades</div>
+    <div>Development</div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="kicker">Who We Are</div>
+        <h2 style="font-size:36px;line-height:1.15;margin-bottom:18px">One company, accountable for the whole build</h2>
+        <p>Solomon Kin Construction LLC is a Philadelphia-based construction company built on a simple conviction: the builder who controls the materials, the workforce, and the trades controls the outcome. Where a traditional contractor assembles a project from disconnected vendors, we operate as a single integrated team — sourcing materials through our own supply channels, staffing through our own manpower network, and performing the trades with our own crews and vetted partners.</p>
+        <p>We are part of the <b>Solomon Kin</b> organization, active in United States government contracting since 2018 through Solomon Kin LLC — a prime contractor serving federal, state, and municipal agencies nationwide and in Japan. Solomon Kin Construction brings that same discipline — documented processes, procurement rigor, and on-time delivery — to construction.</p>
+        <p>From a single trades call to a ground-up development, our clients deal with one accountable partner from first estimate to final walkthrough.</p>
+      </div>
+      <div>
+        <ul class="checklist">
+          <li><b>Single point of accountability</b> — one contract, one team, one standard</li>
+          <li><b>Integrated supply chain</b> — materials sourced and scheduled in-house</li>
+          <li><b>Workforce on demand</b> — manpower procurement across the trades</li>
+          <li><b>Public and private work</b> — government, commercial, and residential</li>
+          <li><b>Philadelphia roots</b> — headquartered in Philadelphia, Pennsylvania, working nationwide</li>
+          <li><b>Partner network</b> — licensed design, engineering, and specialty firms</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="capabilities" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Capabilities</div>
+      <h2>Full-spectrum construction capability</h2>
+      <p>Eleven lines of business, one integrated delivery system — modeled on how America's largest construction and building-products companies organize to win and perform major work.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><span class="num">01</span><h3>General Contracting &amp; Construction Management</h3><p>Ground-up construction, design-build delivery, and construction management for public and private owners — budgeting, scheduling, procurement, and field supervision under one accountable team.</p></div>
+      <div class="card"><span class="num">02</span><h3>Building Materials Supply</h3><p>Wholesale sourcing and scheduled delivery of lumber, concrete products, steel, roofing, drywall, and finish materials — the supply backbone that keeps our own projects and our contractor customers moving.</p></div>
+      <div class="card"><span class="num">03</span><h3>Manpower Procurement</h3><p>Skilled-labor staffing across the construction trades — vetted crews scaled to the project, from single-trade support to full site staffing for owners, primes, and developers.</p></div>
+      <div class="card"><span class="num">04</span><h3>Renovation &amp; Rehabilitation</h3><p>Interior and exterior renovation, adaptive reuse, capital improvements, and occupied-space rehabilitation for institutional, commercial, and multifamily properties.</p></div>
+      <div class="card"><span class="num">05</span><h3>Trades Services</h3><p>Self-performed and managed trade work:</p><ul><li>Plumbing</li><li>HVAC</li><li>Electrical</li><li>Painting &amp; coatings</li><li>Carpentry, drywall &amp; framing</li><li>Flooring</li></ul></div>
+      <div class="card"><span class="num">06</span><h3>Concrete, Masonry &amp; Paving</h3><p>Flatwork, foundations, masonry, asphalt paving, and hardscaping — the heavy scopes that set the pace of every site.</p></div>
+      <div class="card"><span class="num">07</span><h3>Roofing</h3><p>Commercial and residential roofing systems — replacement, repair, and preventive maintenance programs.</p></div>
+      <div class="card"><span class="num">08</span><h3>Site Work &amp; Demolition</h3><p>Excavation, grading, site preparation, selective demolition, and debris management — clean, safe sites ready to build.</p></div>
+      <div class="card"><span class="num">09</span><h3>Design &amp; Architecture</h3><p>Architectural design and engineering delivered with our licensed design partners — from concept and permitting support to construction documents.</p></div>
+      <div class="card"><span class="num">10</span><h3>Real Estate Development &amp; Acquisition</h3><p>Ground-up development and value-add acquisition of residential and commercial property, Philadelphia first — we build what we own, and we own what we build.</p></div>
+      <div class="card"><span class="num">11</span><h3>Facilities Maintenance &amp; Preservation</h3><p>Preventive maintenance, repair programs, janitorial and grounds services, snow removal, and property preservation for portfolios and public facilities.</p></div>
+      <div class="card"><span class="num">+</span><h3>Restoration &amp; Recovery</h3><p>Waterproofing, insulation, glass and glazing, welding and metal fabrication, and disaster-recovery restoration — the specialty scopes that complete the building envelope.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="sectors">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Sectors We Serve</div>
+      <h2>Built for the work that matters</h2>
+    </div>
+    <div class="grid g4">
+      <div class="card"><h3>Public Works &amp; Infrastructure</h3><p>Municipal and state infrastructure, utilities support, and public facilities — procured, documented, and delivered to public standards.</p></div>
+      <div class="card"><h3>Government &amp; Institutional</h3><p>Federal, state, and local facilities; schools, housing authorities, and institutional campuses — backed by the Solomon Kin organization's government-contracting discipline.</p></div>
+      <div class="card"><h3>Commercial</h3><p>Office, retail, hospitality, and mixed-use construction, fit-out, and renovation for owners and developers.</p></div>
+      <div class="card"><h3>Residential &amp; Multifamily</h3><p>New residential construction, multifamily rehabilitation, and property-preservation programs at portfolio scale.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="model" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Our Model</div>
+      <h2>The integrated advantage</h2>
+      <p>The most successful builders in the industry — the national materials-and-construction groups — win because they integrate vertically: they supply their own materials, staff their own sites, and perform their own work. We are built the same way, at a scale that stays close to the client.</p>
+    </div>
+    <div class="flow">
+      <div class="step"><span class="n">1</span><b>Source</b><span>Materials and partners secured through our own supply channels and trade-credit relationships.</span></div>
+      <div class="step"><span class="n">2</span><b>Supply</b><span>Building products delivered on the project's schedule — not the vendor's.</span></div>
+      <div class="step"><span class="n">3</span><b>Staff</b><span>Vetted manpower across every trade, scaled up or down with the work.</span></div>
+      <div class="step"><span class="n">4</span><b>Self-Perform</b><span>Core trades executed by our own crews and managed partners, to our standard.</span></div>
+      <div class="step"><span class="n">5</span><b>Deliver &amp; Maintain</b><span>On-time completion, documented closeout, and maintenance long after handover.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="safety">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="kicker">Safety &amp; Compliance</div>
+        <h2 style="font-size:36px;line-height:1.15;margin-bottom:18px">Safety is the first deliverable</h2>
+        <p>Every Solomon Kin Construction project starts with a site-specific safety plan, OSHA-aligned work practices, and daily accountability from the field leadership. Our goal on every site, every day, is zero incidents — and a crew that goes home in the condition it arrived.</p>
+        <p>We carry full commercial general liability coverage through the Solomon Kin organization and comply with the insurance, licensing, and reporting requirements of every jurisdiction and owner we serve.</p>
+      </div>
+      <div>
+        <ul class="checklist">
+          <li>Site-specific safety plans on every project</li>
+          <li>OSHA-aligned training and toolbox discipline</li>
+          <li>Licensed trades and permitted work, without exception</li>
+          <li>Documented inspections and incident reporting</li>
+          <li>Drug-free, professionally supervised job sites</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="government" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Government Contracting</div>
+      <h2>Procurement-ready, public-sector fluent</h2>
+      <p>Construction is a public business: schools, housing, infrastructure, and facilities are bought through formal solicitation. Solomon Kin Construction is organized for that arena from day one — SAM.gov registration in progress, formal proposal discipline inherited from the Solomon Kin organization's prime-contracting practice, and a supplier and subcontractor bench built solicitation by solicitation.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><h3>For Agencies &amp; Owners</h3><p>A responsive, documented bidder for construction, materials, and facilities work — capability statements and proposals prepared to the standard public buyers expect.</p></div>
+      <div class="card"><h3>For Prime Contractors</h3><p>A vertically integrated subcontracting and supply partner: materials, manpower, and self-performed trades packaged to strengthen your bid and your performance.</p></div>
+      <div class="card"><h3>For Suppliers &amp; Subcontractors</h3><p>Join our bench. We build standing supplier and subcontractor relationships in every trade and material category we buy — register your company with us today.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact-box">
+      <div class="kicker">Contact</div>
+      <h2 style="font-size:34px">Let's build something</h2>
+      <p style="margin-top:12px;max-width:640px">Project inquiries, teaming, materials supply, and manpower requests — reach the Solomon Kin Construction team directly.</p>
+      <div class="cgrid">
+        <div><b>Head Office</b><span>106 West Walnut Park Drive<br>Philadelphia, PA 19120</span></div>
+        <div><b>Phone</b><span><a href="tel:+12673260268">(267) 326-0268</a></span></div>
+        <div><b>Email</b><span><a href="mailto:solomonkinllc@gmail.com">solomonkinllc@gmail.com</a></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>Solomon Kin Construction LLC</b><br>
+      Vertically integrated construction, building materials, manpower, and development.<br>
+      Philadelphia, Pennsylvania
+    </div>
+    <div>
+      <b>The Solomon Kin Organization</b><br>
+      <a href="https://solomonkinrecords.com">Solomon Kin LLC — Government Contracting</a><br>
+      HarborLink Partners · REALAiiD
+    </div>
+    <div>
+      <b>Navigate</b><br>
+      <a href="#about">About</a> · <a href="#capabilities">Capabilities</a> · <a href="#sectors">Sectors</a><br>
+      <a href="#model">Our Model</a> · <a href="#safety">Safety</a> · <a href="#government">Government</a>
+    </div>
+  </div>
+  <div class="wrap fine">© 2026 Solomon Kin Construction LLC. All rights reserved. &nbsp;·&nbsp; solomonkinconstruction.com</div>
+</footer>
+
+</body>
+</html>
