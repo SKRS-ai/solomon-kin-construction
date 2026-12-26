@@ -152,3 +152,7 @@
   .loginbox input:focus{outline:2px solid var(--amber);border-color:transparent}
   .lsubmit{background:var(--navy);color:#fff;border:none;font-weight:800;letter-spacing:1px;text-transform:uppercase;font-size:14px;padding:13px 24px;border-radius:4px;cursor:pointer}
   .lsubmit:hover{background:var(--navy2)}
+
+  /* document download links */
+  .dl{display:inline-block;margin-top:12px;font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase;color:var(--amber2);text-decoration:none}
+  .dl:hover{color:var(--navy)}

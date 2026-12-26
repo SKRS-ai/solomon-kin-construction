@@ -18,6 +18,11 @@ estate development & acquisition, under one roof. A Solomon Kin company.
   `renovation-restoration.html`, `roofing.html`, `concrete-masonry.html`,
   `demolition-site-work.html`, `property-preservation.html`
 - `projects.html` — projects & capabilities (general capability terms only)
+- `documents.html` — document library (capability statement, line cards, registration documents)
+- `assets/docs/` — downloadable PDFs: `company/` (capability statement, services line card),
+  `departments/` (one line card per department), `forms/` (trade-partner registration
+  information sheet), `solicitations/` (per-opportunity packages for registered partners;
+  no live bid documents posted publicly)
 - `members.html` — trade-partner portal registration + member sign-in
   (FormSubmit to infobus@solomonkinllc.com)
 - `assets/` — site photography
