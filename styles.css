@@ -111,7 +111,6 @@
     .strip .wrap{grid-template-columns:repeat(2,1fr)}
     .split,.g2,.cgrid{grid-template-columns:1fr}
     .hero h1{font-size:38px}
-    nav{display:none}
   }
   /* subpage hero */
   .pagehero{background:linear-gradient(115deg,var(--navy) 55%,var(--navy2));color:#fff;position:relative;overflow:hidden}
@@ -156,3 +155,35 @@
   /* document download links */
   .dl{display:inline-block;margin-top:12px;font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase;color:var(--amber2);text-decoration:none}
   .dl:hover{color:var(--navy)}
+  /* responsive navigation — hamburger (tablet & phone; desktop unchanged) */
+  .nav-toggle{display:none;background:none;border:none;cursor:pointer;padding:10px;flex-direction:column;gap:5px;flex:none}
+  .nav-toggle span{display:block;width:26px;height:3px;background:var(--navy);border-radius:2px;transition:transform .2s ease,opacity .2s ease}
+  .nav-toggle.active span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  .nav-toggle.active span:nth-child(2){opacity:0}
+  .nav-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+  img,video,table{max-width:100%}
+  @supports (overflow:clip){body{overflow-x:clip}}
+  @media(max-width:960px){
+    .nav-toggle{display:flex}
+    header nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;flex-wrap:nowrap;gap:0;padding:8px 24px 16px;border-bottom:3px solid var(--amber);box-shadow:0 12px 18px rgba(10,31,51,.14);z-index:60}
+    header nav.open{display:flex}
+    header nav a{padding:13px 2px;border-bottom:1px solid var(--line);font-size:15px}
+    header nav .cta-btn{text-align:center;margin-top:10px;border-bottom:none}
+  }
+  /* small-phone polish */
+  @media(max-width:640px){
+    .wrap{padding:0 18px}
+    .hrow{padding:12px 18px}
+    .hero .wrap{padding-top:56px;padding-bottom:56px}
+    .hero h1{font-size:32px}
+    .hero p{font-size:17px}
+    .pagehero .wrap{padding-top:42px;padding-bottom:42px}
+    .pagehero h1{font-size:30px}
+    .pagehero p{font-size:16px}
+    .sec-head h2{font-size:28px}
+    section{padding:52px 0}
+    .contact-box{padding:28px 22px}
+    .brand .bname{font-size:18px}
+    .mark{width:44px;height:44px;font-size:20px}
+    .util .u-right{gap:14px}
+  }
