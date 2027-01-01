@@ -79,12 +79,7 @@
         <div class="kicker">Registration</div>
         <h2 style="font-size:30px">Register your company</h2>
         <p style="margin-top:10px">Complete the trade-partner portal registration below. Registrations are reviewed by our procurement team; approved partners receive portal credentials and are added to the bench for their trade and service area.</p>
-        <form class="cform" action="https://formsubmit.co/infobus@solomonkinllc.com" method="POST">
-          <input type="hidden" name="_subject" value="Trade-Partner Portal Registration — Solomon Kin Construction LLC">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="true">
-          <input type="hidden" name="_next" value="https://solomonkinconstruction.com/members.html#registration-thanks">
-          <input type="text" name="_honey" style="display:none">
+        <form class="cform" id="reg-form">
           <div class="frow">
             <label>Company name<input type="text" name="company" required autocomplete="organization"></label>
             <label>Contact name<input type="text" name="contact_name" required autocomplete="name"></label>
@@ -118,7 +113,7 @@
           </div>
           <label>Service area &amp; capabilities<textarea name="message" rows="4" placeholder="Where you work, what you supply or perform, licenses and certifications held"></textarea></label>
           <button type="submit" class="csubmit">Submit Registration</button>
-          <p class="fnote">Registrations go directly to our procurement team at infobus@solomonkinllc.com. We review every registration and respond to firms that match upcoming requirements.</p>
+          <p class="fnote">Submitting creates your trade-partner account — watch for a confirmation email to verify your address. Our procurement team reviews every registration and responds to firms that match upcoming requirements.</p>
         </form>
         <div id="registration-thanks" class="thanks"><b>Registration received.</b><span>Our procurement team will review your company and reply from infobus@solomonkinllc.com.</span></div>
       </div>
@@ -126,12 +121,7 @@
         <div class="loginbox">
           <h3>Member sign-in</h3>
           <p>Approved trade partners sign in to the portal to update company information, capabilities, and service areas.</p>
-          <form action="https://formsubmit.co/infobus@solomonkinllc.com" method="POST">
-            <input type="hidden" name="_subject" value="Trade-Partner Portal Sign-In Request — Solomon Kin Construction LLC">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_captcha" value="true">
-            <input type="hidden" name="_next" value="https://solomonkinconstruction.com/members.html#signin-thanks">
-            <input type="text" name="_honey" style="display:none">
+          <form id="signin-form">
             <label>Email<input type="email" name="email" required autocomplete="email"></label>
             <label>Password<input type="password" name="password" required autocomplete="current-password"></label>
             <button type="submit" class="lsubmit">Sign In</button>
@@ -182,6 +172,68 @@
 <p>Part of the Solomon Kin network: <a href="https://www.solomonkinllc.com">solomonkinllc.com</a></p>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="platform-config.js"></script>
+<script>
+(function(){
+  if(!window.SK_PLATFORM || !window.supabase) return;
+  var client = window.supabase.createClient(window.SK_PLATFORM.SUPABASE_URL, window.SK_PLATFORM.SUPABASE_ANON_KEY);
+  function showThanks(id, title, msg){
+    var box = document.getElementById(id);
+    if(box){
+      var b = box.querySelector('b'), s = box.querySelector('span');
+      if(b && title) b.textContent = title;
+      if(s && msg) s.textContent = msg;
+    }
+    window.location.hash = id;
+  }
+  var reg = document.getElementById('reg-form');
+  if(reg){
+    reg.addEventListener('submit', function(e){
+      e.preventDefault();
+      var fd = new FormData(reg);
+      client.auth.signUp({
+        email: fd.get('email'),
+        password: fd.get('password'),
+        options: {
+          data: {
+            app_domain: window.SK_PLATFORM.APP_DOMAIN,
+            account_kind: 'trade_partner',
+            company: fd.get('company') || '',
+            contact_name: fd.get('contact_name') || '',
+            trade: fd.get('trade') || '',
+            phone: fd.get('phone') || '',
+            capabilities: fd.get('message') || ''
+          },
+          emailRedirectTo: 'https://solomonkinconstruction.com/email-confirmed.html'
+        }
+      }).then(function(res){
+        if(res.error){
+          showThanks('registration-thanks', 'Registration could not be completed.', res.error.message);
+          return;
+        }
+        reg.reset();
+        showThanks('registration-thanks', 'Registration received.', 'A confirmation email is on its way to your address \u2014 click its link to verify your email and activate your account. Our procurement team reviews every registration.');
+      });
+    });
+  }
+  var signin = document.getElementById('signin-form');
+  if(signin){
+    signin.addEventListener('submit', function(e){
+      e.preventDefault();
+      var fd = new FormData(signin);
+      client.auth.signInWithPassword({ email: fd.get('email'), password: fd.get('password') })
+      .then(function(res){
+        if(res.error){
+          showThanks('signin-thanks', 'Sign-in could not be completed.', res.error.message);
+          return;
+        }
+        showThanks('signin-thanks', 'Signed in.', 'Welcome back \u2014 your trade-partner account is active for ' + (res.data.user ? res.data.user.email : '') + '.');
+      });
+    });
+  }
+})();
+</script>
 <script>
 (function(){var t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');if(!t||!n)return;t.addEventListener('click',function(){var open=n.classList.toggle('open');t.classList.toggle('active',open);t.setAttribute('aria-expanded',open?'true':'false');t.setAttribute('aria-label',open?'Close menu':'Open menu');});n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');t.classList.remove('active');t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Open menu');});});})();
 </script>
